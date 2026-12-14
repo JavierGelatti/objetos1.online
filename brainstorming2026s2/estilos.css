@@ -60,6 +60,7 @@
   --acento: rgb(30 70 140);
   --texto: #222;
   --gris: #666;
+  --margen: 1.25rem;  /* margen de la página a cada lado de la columna de texto */
 }
 
 *,
@@ -88,7 +89,7 @@ body {
 
 /* Columna de texto */
 body > header, body > main {
-  width: min(37.5rem, 100% - 2.5rem);
+  width: min(37.5rem, 100% - 2 * var(--margen));
   margin-inline: auto;
 }
 
@@ -216,6 +217,10 @@ ol > li::marker { font-weight: bold; }
   inset: -3px;
   border-radius: 4px;
   cursor: pointer;
+  /* los clics seguidos (abrir, cerrar, abrir) cuentan como doble o triple clic:
+     sin esto, el navegador selecciona el texto de la tarjeta que se abre */
+  -webkit-user-select: none;
+  user-select: none;
 }
 .zona:hover, input:focus-visible + .zona { outline: 2px dashed var(--acento); }
 input:checked ~ .zona { outline: 3px solid var(--acento); }
@@ -324,6 +329,28 @@ input:checked ~ .tarjeta {
 .pregunta {
   text-align: center;
   text-wrap: balance;
+}
+
+/* Comentario o aclaración: franja gris claro, en itálica, con un globo de pensamiento.
+   La franja se sale de la columna lo mismo que el margen de la página (--margen) a cada lado:
+   en el celular llega a los bordes de la pantalla. El relleno compensa, así que el texto
+   queda donde estaría dentro de la columna. */
+.nota {
+  position: relative;
+  margin-inline: calc(-1 * var(--margen));
+  padding: 0.7em calc(1em + var(--margen)) 0.7em calc(2.9em + var(--margen));
+  background: #f3f3f3;
+  font-style: italic;
+  color: #444;
+}
+.nota::before {
+  content: "\1F4AD\FE0F";
+  content: "\1F4AD\FE0F" / "";  /* que los lectores de pantalla no lo lean */
+  position: absolute;
+  left: calc(0.85em + var(--margen));
+  top: 0.7em;
+  font-style: normal;  /* que el emoji no se incline con el texto */
+  font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif;
 }
 
 /* Separador entre secciones: una línea recta, como la del encabezado */
