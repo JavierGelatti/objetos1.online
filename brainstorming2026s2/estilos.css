@@ -1,0 +1,382 @@
+/* Resumen del encuentro de Objetos 1: estilos mínimos, imitando el cuadernillo */
+
+/* Tipografías incluidas (subconjuntos Latin-1, puntuación y flechas; licencia en fuentes/OFL.txt) */
+@font-face {
+  font-family: "Noto Sans";
+  src: url("fuentes/NotoSans-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans";
+  src: url("fuentes/NotoSans-Italic.woff2") format("woff2");
+  font-weight: normal;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans";
+  src: url("fuentes/NotoSans-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans";
+  src: url("fuentes/NotoSans-BoldItalic.woff2") format("woff2");
+  font-weight: bold;
+  font-style: italic;
+  font-display: swap;
+}
+/* Noto Sans no tiene flechas (→ ↓): se toman de Noto Sans Symbols */
+@font-face {
+  font-family: "Noto Sans";
+  src: url("fuentes/NotoSansSymbols-Flechas.woff2") format("woff2");
+  unicode-range: U+2190-21FF;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Mono";
+  src: url("fuentes/NotoSansMono-Regular.woff2") format("woff2");
+  font-weight: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Noto Sans Mono";
+  src: url("fuentes/NotoSansMono-Bold.woff2") format("woff2");
+  font-weight: bold;
+  font-display: swap;
+}
+/* Solo el ❦ del separador */
+@font-face {
+  font-family: "Noto Sans Symbols 2";
+  src: url("fuentes/NotoSansSymbols2-Regular.woff2") format("woff2");
+  unicode-range: U+2766;
+  font-display: swap;
+}
+
+:root {
+  --acento: rgb(30 70 140);
+  --texto: #222;
+  --gris: #666;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+/* body ocupa todo el ancho y es un contenedor: así las fotos pueden medirse
+   contra el ancho de la pantalla (cqw) y salirse de la columna de texto */
+body {
+  margin: 0;
+  padding: 2rem 0 3rem;
+  container-type: inline-size;
+  font-family: "Noto Sans", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--texto);
+  background: #fff;
+}
+
+/* Columna de texto */
+body > header, body > main {
+  width: min(37.5rem, 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+/* Títulos */
+h1, h2, h3, h4, h5 {
+  color: var(--acento);
+  line-height: 1.25;
+  margin: 1.6em 0 0.4em;
+}
+h1 { font-size: 1.9rem; margin-top: 0; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.15rem; }
+h4 { font-size: 1rem; }
+h5 { font-size: 0.9rem; }
+
+p, ul, ol, dl, figure {
+  margin: 0 0 1em;
+}
+
+a {
+  color: var(--acento);
+  text-underline-offset: 0.15em;
+}
+
+/* Encabezado */
+header {
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--acento);
+}
+header h1, .subtitulo { text-align: center; }
+.subtitulo {
+  font-size: 1.35rem;
+  line-height: 1.35;
+  margin-bottom: 0.75rem;
+}
+.diagrama { margin: 1.5rem 0 0.5rem; }
+
+/* Listas: viñetas cuadradas y números en color de acento */
+ul, ol { padding-left: 1.4em; }
+ul { list-style-type: square; }
+li { margin: 0.2em 0; }
+li::marker { color: var(--acento); }
+ol > li::marker { font-weight: bold; }
+
+/* Fotos y diagramas: ocupan todo el ancho de su figura */
+.diagrama svg, .foto svg, .foto img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+/* Las fotos y los diagramas tienen su tamaño mientras haya lugar, centrados;
+   si no lo hay, se achican hasta el 60 % y a partir de ahí se desplazan de costado.
+   No respetan el relleno de la columna: pueden llegar hasta los bordes de la pantalla
+   (100cqw es el ancho de body, que no incluye la barra de desplazamiento) */
+.foto {
+  --proporcion: 1;
+  /* ancho: el que le toca según la escala, pero nunca menos que su mínimo (60 %)
+     salvo que no entre en la pantalla, y nunca más que la pantalla */
+  --ancho-actual: min(100cqw, max(var(--ancho) * 0.6, min(var(--ancho), 100cqw * var(--proporcion))));
+  margin-inline: calc(50% - var(--ancho-actual) / 2);
+}
+.foto .desplazable { overflow-x: auto; }
+.foto svg, .foto .lienzo { min-width: calc(var(--ancho) * 0.6); }
+.foto-ancha { --ancho: 60rem; }
+/* La foto angosta se achica con la misma escala que las anchas (27rem = 0.45 × 60rem) */
+.foto-angosta { --ancho: 27rem; --proporcion: 0.45; }
+.pizarron { --ancho: 90rem; }
+/* Foto grupal: una imagen común, sin texto encima ni desplazamiento */
+.foto-grupal { --ancho: 45rem; }
+/* Diagrama del pizarrón de la Parte I */
+.diagrama-pizarron .tema { font-size: 19px; font-weight: bold; fill: var(--acento); }
+/* El diagrama sí deja el relleno de la columna a los costados: se lo agrega
+   al propio SVG, y el ancho crece en lo mismo para que el dibujo siga midiendo 60rem */
+.diagrama-pizarron { --ancho: 62.5rem; }
+.diagrama-pizarron svg { padding-inline: 1.25rem; min-width: calc(60rem * 0.6 + 2.5rem); }
+
+.foto figcaption {
+  margin-top: 0.4em;
+  padding-inline: 1.25rem;
+  font-size: 0.85rem;
+  color: var(--gris);
+  text-align: center;
+}
+/* Fotos de los papeles: el texto transcripto va encima, transparente,
+   para que se pueda seleccionar y buscar */
+.transcripcion {
+  font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
+  fill: transparent;
+}
+.transcripcion ::selection {
+  /* Chrome usa fill y Firefox usa color para pintar el texto seleccionado */
+  fill: transparent;
+  color: transparent;
+  background: rgb(61 123 253 / 40%);
+}
+/* Pizarrón de la Parte II: cada post-it es un botón de opción invisible
+   que, al elegirlo, muestra su tarjeta con el texto */
+.lienzo { position: relative; }
+/* la foto es una etiqueta del botón "ninguno": tocar el fondo cierra el post-it abierto */
+.fondo { display: block; }
+/* la lista no ocupa lugar ni tapa la foto: cada post-it se ubica directamente sobre .lienzo */
+.postits {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.postits li {
+  position: absolute;
+  left: var(--x);
+  top: var(--y);
+  width: var(--w);
+  height: var(--h);
+  margin: 0;
+}
+.postits li:has(:checked) { z-index: 2; }
+.lienzo input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.zona {
+  position: absolute;
+  inset: -3px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.zona:hover, input:focus-visible + .zona { outline: 2px dashed var(--acento); }
+input:checked ~ .zona { outline: 3px solid var(--acento); }
+/* sobre el post-it elegido aparece otra zona que elige "ninguno": tocarlo de nuevo lo cierra */
+.zona-cerrar { display: none; }
+input:checked ~ .zona-cerrar { display: block; }
+.tarjeta {
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 50%;
+  transform: translateX(-50%);
+  width: var(--lado);
+  min-height: var(--lado);
+  margin: 0;
+  padding: 1.1em 1em;
+  background: var(--color);
+  /* sombra de papel: más marcada abajo, como un post-it pegado */
+  box-shadow: 0 1px 2px rgb(0 0 0 / 20%), 0 10px 14px -6px rgb(0 0 0 / 35%);
+  font-size: 1rem;
+  line-height: 1.35;
+  text-align: center;
+  overflow-wrap: break-word;
+}
+.tarjeta .flecha { display: block; }
+input:checked ~ .tarjeta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.arriba .tarjeta { top: auto; bottom: calc(100% + 8px); }
+.izq .tarjeta { left: 0; transform: none; }
+.der .tarjeta { left: auto; right: 0; transform: none; }
+.lado .tarjeta { top: 50%; left: calc(100% + 8px); transform: translateY(-50%); }
+.quien {
+  display: block;
+  margin-top: 0.3em;
+  text-align: left;
+  color: rgb(0 0 0 / 55%);
+}
+/* Donde se puede, la tarjeta se ancla al post-it con posición fija: así no la recorta
+   el contenedor desplazable, y el navegador elige abrirla abajo, arriba o corrida
+   a un costado según el lugar que haya en la pantalla */
+@supports (position-anchor: --a) {
+  .postits li .tarjeta {
+    position: fixed;
+    inset: auto;
+    transform: none;
+    margin: 8px;
+    position-area: bottom;
+    position-try-fallbacks: flip-block, bottom span-right, top span-right, bottom span-left, top span-left;
+  }
+  .postits li.lado .tarjeta {
+    position-area: right;
+    position-try-fallbacks: flip-inline, bottom, top;
+  }
+}
+.cerrar {
+  position: absolute;
+  top: 0.2em;
+  right: 0.5em;
+  cursor: pointer;
+  color: var(--gris);
+  font-size: 1.2em;
+}
+
+/* Referencias */
+.referencias li + li { margin-top: 0.5em; }
+.referencias p { margin: 0; }
+.referencias .comentario {
+  margin-top: 0.2em;
+  font-size: 0.92em;
+  color: var(--gris);
+}
+
+/* Cita de Kent Beck */
+.cita {
+  margin: 2.5em 0 0;
+}
+.cita blockquote, .cita figcaption { margin: 0 1.5rem; }
+/* una línea corta arriba y otra abajo la separan del resto */
+.cita::before, .cita::after {
+  content: "";
+  display: block;
+  width: 5rem;
+  margin: 0 auto 1.2em;
+  border-top: 1px solid var(--acento);
+}
+.cita::after { margin: 1.2em auto 0; }
+.cita p[lang="en"] {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: #444;
+}
+.cita blockquote p:last-child { margin-bottom: 0.3em; }
+.cita figcaption {
+  text-align: right;
+  font-size: 0.9rem;
+}
+
+/* Párrafos de presentación, debajo de la línea del encabezado */
+.presentacion { margin-top: 1.5rem; }
+.presentacion p:last-child { margin-bottom: 0; }
+
+/* Pregunta destacada, centrada */
+.pregunta {
+  text-align: center;
+  text-wrap: balance;
+}
+
+/* Separador entre secciones: una línea recta, como la del encabezado */
+hr {
+  border: 0;
+  border-top: 1px solid var(--acento);
+  margin: 2.5em 0 0;
+}
+/* Separador dentro de una sección: un floroncito centrado entre rayas */
+section hr {
+  border-top: 0;
+  margin: 1.5em 0;
+  text-align: center;
+  color: var(--acento);
+  line-height: 1;
+}
+section hr::after {
+  content: "— ❦ —";
+  content: "— ❦ —" / "";  /* que los lectores de pantalla no lo lean */
+  font-family: "Noto Sans Symbols 2", "Noto Sans", sans-serif;
+  font-size: 1.4rem;
+}
+
+@media print {
+  body { padding: 0; font-size: 11pt; }
+  body > header, body > main { width: auto; }
+  a { color: inherit; text-decoration: none; }
+  .referencias a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    word-break: break-all;
+  }
+  h2, h3, h4, h5 { break-after: avoid; }
+  figure, li { break-inside: avoid; }
+  .pizarron { break-inside: auto; }
+  /* los post-its se imprimen como lista, debajo de la foto */
+  .foto svg, .foto .lienzo { min-width: 0; }
+  .postits { padding-left: 1.4em; list-style: square; }
+  .postits li { position: static; width: auto; height: auto; }
+  .lienzo input, .zona, .cerrar { display: none; }
+  /* sin barra de desplazamiento ni contorno del post-it abierto */
+  .foto .desplazable { overflow-x: visible; }
+  input:checked ~ .zona-cerrar { display: none; }
+  .postits li .tarjeta {
+    display: block;
+    position: static;
+    min-height: 0;
+    background: none;
+    transform: none;
+    margin: 0;
+    width: auto;
+    padding: 0;
+    box-shadow: none;
+    text-align: left;
+  }
+}

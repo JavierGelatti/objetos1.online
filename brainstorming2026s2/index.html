@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Resumen del encuentro de Programación con Objetos 1 (2026s2)</title>
+  <link rel="stylesheet" href="estilos.css">
+  <link rel="canonical" href="https://objetos1.online/brainstorming2026s2/">
+  <!-- Vista previa al compartir el enlace (Open Graph) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_AR">
+  <meta property="og:title" content="Programación con Objetos 1">
+  <meta property="og:description" content="Resumen del encuentro de reflexión y cierre del cuatrimestre (2026s2)">
+  <meta property="og:url" content="https://objetos1.online/brainstorming2026s2/">
+  <meta property="og:image" content="https://objetos1.online/brainstorming2026s2/vista-previa.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Diagrama de tres objetos, A, B y C, que colaboran enviándose mensajes.">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header>
+  <h1>Programación con Objetos 1</h1>
+  <p class="subtitulo">Encuentro de reflexión y cierre del cuatrimestre (2026s2)</p>
+  <figure class="diagrama">
+    <svg viewBox="-23 -197 266 236" role="img" aria-labelledby="diagrama-titulo">
+      <title id="diagrama-titulo">Tres objetos, A, B y C, colaboran enviándose mensajes. A le envía a B escuchar: unaIdea; B le envía a A comparar: miIdea con: unaIdea; C le envía a A comparar: otraIdea con: unaIdea; B le envía a unCuaderno anotar: unaIdeaDeProyecto, y C le envía a unCronómetro tiempoRestante.</title>
+      <!-- Diagrama de la tapa del cuadernillo (cuadernillo/secciones/portada.tex). Unidades: pt. -->
+      <defs>
+        <marker id="punta" viewBox="0 -2 6 4" markerWidth="6" markerHeight="4"
+                refX="2.54" refY="0" orient="auto" markerUnits="userSpaceOnUse">
+          <path d="M5.74 0L1.25 1.79L2.74 0L1.25-1.79Z" fill="#333"/>
+        </marker>
+      </defs>
+
+      <!-- Mensajes -->
+      <g fill="none" stroke="#333" stroke-width="0.8" marker-end="url(#punta)">
+        <path d="M38.07 -170 C101.64 -190.65 145.9 -190.65 205.38 -171.33"/>
+        <path d="M208.92 -162.23 C143.52 -150.7 104.02 -150.7 42.84 -161.48"/>
+        <path d="M119.79 -62.89 L36.81 -150.24"/>
+        <path d="M220.99 -149.38 L186.03 -4.88"/>
+        <path d="M116.62 -43.75 L26.2 3.62"/>
+      </g>
+
+      <!-- Objetos: un grupo de tres -->
+      <g fill="#e4e9f2" stroke="#1e468c" stroke-width="0.9">
+        <circle cx="22.76" cy="-165.03" r="15.65"/>
+        <circle cx="224.78" cy="-165.03" r="15.65"/>
+        <circle cx="130.88" cy="-51.21" r="15.65"/>
+      </g>
+      <g font-family="'Noto Sans', sans-serif" font-size="11" font-weight="bold"
+         fill="#1e468c" text-anchor="middle" dominant-baseline="central">
+        <text x="22.76" y="-165.03">A</text>
+        <text x="224.78" y="-165.03">B</text>
+        <text x="130.88" y="-51.21">C</text>
+      </g>
+
+      <!-- Objetos del entorno (también son objetos) -->
+      <g fill="#fff" stroke="#1e468c" stroke-width="0.7">
+        <circle cx="11.38" cy="11.38" r="12.09"/>
+        <circle cx="182.1" cy="11.38" r="12.09"/>
+      </g>
+      <g fill="none" stroke="#1e468c" stroke-width="0.91" stroke-linecap="round" stroke-linejoin="round">
+        <!-- Tabler Icons "stopwatch" (MIT) -->
+        <circle cx="11.38" cy="12.09" r="4.98"/>
+        <path d="M13.16 10.31L11.38 12.09M14.94 8.54L15.65 7.82M12.8 4.98H9.96"/>
+        <!-- Lucide "notebook" (ISC) -->
+        <rect x="177.2" y="5.26" width="9.79" height="12.23" rx="1.2"/>
+        <path d="M184.54 5.26V17.5M175.98 7.71H178.43M175.98 10.16H178.43M175.98 12.6H178.43M175.98 15.05H178.43"/>
+      </g>
+      <g font-family="'Noto Sans Mono', monospace" font-size="8" text-anchor="middle">
+        <text x="11.38" y="35">unCronómetro</text>
+        <text x="182.1" y="35">unCuaderno</text>
+      </g>
+
+      <!-- Etiquetas de los mensajes -->
+      <g font-family="'Noto Sans Mono', monospace" font-size="7.5" font-weight="bold"
+         fill="#1e468c" text-anchor="middle" dominant-baseline="central"
+         stroke="#fff" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">
+        <text transform="translate(123.77 -191.29)">escuchar: unaIdea</text>
+        <text transform="translate(123.77 -165.08)">
+          <tspan x="0" y="-4.48">comparar: miIdea</tspan>
+          <tspan x="0" y="4.48">con: unaIdea</tspan>
+        </text>
+        <text transform="translate(92.88 -106.17) rotate(46.47)">
+          <tspan x="0" y="-4.48">comparar: otraIdea</tspan>
+          <tspan x="0" y="4.48">con: unaIdea</tspan>
+        </text>
+        <text transform="translate(196.52 -76.62) rotate(-76.4)">anotar: unaIdeaDeProyecto</text>
+        <text transform="translate(66.39 -25.02) rotate(-27.65)">tiempoRestante</text>
+      </g>
+    </svg>
+  </figure>
+</header>
+
+<main>
+
+  <div class="presentacion">
+    <p>Durante la mañana del sábado 12 de diciembre de 2026, el equipo docente de la comisión 3 de Programación con Objetos&nbsp;1 (con algunos invitados especiales) nos juntamos a reflexionar y hacer un brainstorming sobre la materia, y a despedir el cuatrimestre.</p>
+    <p>Durante el encuentro pudimos intercambiar ideas, y también la pasamos bien. Esta página muestra el resultado de la discusión y parte del contenido de las presentaciones que hubo.</p>
+  </div>
+
+  <figure class="cita">
+    <blockquote>
+      <p>“Las ideas son como pajaritos asustadizos. Si los espantamos, dejan de venir. Cuando tengas una idea, alimentala un poco. […]”</p>
+      <p lang="en">“Ideas are like frightened little birds. If you scare them away they will stop coming around. When you have an idea, feed it a little. Invalidate it as quickly as you can, but from data not from a lack of self-esteem.”</p>
+    </blockquote>
+    <figcaption>— Kent Beck, <cite lang="en">Mastering Programming</cite> (2016)</figcaption>
+  </figure>
+
+
+  <section id="participantes" aria-labelledby="participantes-titulo">
+    <h2 id="participantes-titulo">Participantes</h2>
+
+    <p>Abril, Elian, Enzo, Facu (quien les escribe), Fercho, Lucía, MatiC, MatiF, Santi.</p>
+  </section>
+
+  <section id="introduccion" aria-labelledby="introduccion-titulo">
+    <h2 id="introduccion-titulo">Introducción</h2>
+
+    <p>Para abrir el evento, di una pequeña presentación sobre el objetivo del encuentro, mencionando también algunas características que encontramos en el contexto actual. El formato de la presentación fue haciendo un collage en vivo, con un celular que transmitía video en tiempo real por el proyector (aquí se ven las fotos del resultado final).</p>
+
+    <figure class="foto foto-ancha">
+      <div class="desplazable">
+        <svg viewBox="0 0 2000 1413" role="img" aria-label="Foto del papel de la introducción, con post-its escritos a mano.">
+          <image href="fotos/foto3.webp" width="2000" height="1413"/>
+          <g class="transcripcion">
+            <text y="665" font-size="55.9"><tspan x="768" textLength="154" lengthAdjust="spacingAndGlyphs">¿Para</tspan> <tspan x="952" textLength="88" lengthAdjust="spacingAndGlyphs">qué</tspan> <tspan x="1062" textLength="217" lengthAdjust="spacingAndGlyphs">aprender</tspan></text>
+            <text y="740" font-size="55.9"><tspan x="798" textLength="346" lengthAdjust="spacingAndGlyphs">programación</tspan> <tspan x="1177" textLength="77" lengthAdjust="spacingAndGlyphs">con</tspan></text>
+            <text y="820" font-size="55.9"><tspan x="793" textLength="216.1" lengthAdjust="spacingAndGlyphs">objetos?</tspan></text>
+            <text y="1007" font-size="59.7"><tspan x="769" textLength="129" lengthAdjust="spacingAndGlyphs">¿Qué</tspan> <tspan x="921" textLength="122" lengthAdjust="spacingAndGlyphs">valor</tspan> <tspan x="1074" textLength="82" lengthAdjust="spacingAndGlyphs">nos</tspan> <tspan x="1181" textLength="64" lengthAdjust="spacingAndGlyphs">da</tspan></text>
+            <text y="1079" font-size="59.7"><tspan x="806" textLength="149" lengthAdjust="spacingAndGlyphs">haber</tspan> <tspan x="979" textLength="195" lengthAdjust="spacingAndGlyphs">cursado</tspan></text>
+            <text y="1152" font-size="59.7"><tspan x="815" textLength="186" lengthAdjust="spacingAndGlyphs">Objetos</tspan> <tspan x="1030" textLength="61" lengthAdjust="spacingAndGlyphs">1?</tspan></text>
+            <text y="237" font-size="61.7"><tspan x="504" textLength="195" lengthAdjust="spacingAndGlyphs">Generar</tspan> <tspan x="738" textLength="129" lengthAdjust="spacingAndGlyphs">ideas</tspan> <tspan x="897" textLength="25" lengthAdjust="spacingAndGlyphs">y</tspan></text>
+            <text y="312.5" font-size="61.7"><tspan x="507" textLength="222" lengthAdjust="spacingAndGlyphs">proyectos</tspan> <tspan x="760" textLength="129" lengthAdjust="spacingAndGlyphs">para</tspan></text>
+            <text y="382" font-size="61.7"><tspan x="511" textLength="185" lengthAdjust="spacingAndGlyphs">mejorar</tspan> <tspan x="726" textLength="164" lengthAdjust="spacingAndGlyphs">Objetos</tspan> <tspan x="902" textLength="26" lengthAdjust="spacingAndGlyphs">1</tspan></text>
+            <text y="254.5" font-size="54"><tspan x="1102" textLength="60" lengthAdjust="spacingAndGlyphs">La</tspan> <tspan x="1201" textLength="243" lengthAdjust="spacingAndGlyphs">motivación</tspan></text>
+            <text y="315" font-size="54"><tspan x="1103" textLength="59" lengthAdjust="spacingAndGlyphs">de</tspan> <tspan x="1193" textLength="252" lengthAdjust="spacingAndGlyphs">estudiantes</tspan></text>
+            <text y="374.5" font-size="54"><tspan x="1108" textLength="44" lengthAdjust="spacingAndGlyphs">(y</tspan> <tspan x="1189" textLength="203" lengthAdjust="spacingAndGlyphs">docentes)</tspan></text>
+            <text y="594.5" font-size="59.7"><tspan x="112" textLength="193" lengthAdjust="spacingAndGlyphs">Proyecto</tspan> <tspan x="347" textLength="230" lengthAdjust="spacingAndGlyphs">intelectual</tspan></text>
+            <text y="662.5" font-size="59.7"><tspan x="226" textLength="149" lengthAdjust="spacingAndGlyphs">común</tspan></text>
+            <text y="831" font-size="54"><tspan x="162" textLength="44" lengthAdjust="spacingAndGlyphs">El</tspan> <tspan x="237" textLength="214" lengthAdjust="spacingAndGlyphs">producto</tspan></text>
+            <text y="898" font-size="54"><tspan x="159" textLength="67" lengthAdjust="spacingAndGlyphs">de</tspan> <tspan x="239" textLength="63" lengthAdjust="spacingAndGlyphs">la</tspan> <tspan x="331" textLength="268" lengthAdjust="spacingAndGlyphs">educación...</tspan></text>
+            <text y="1059" font-size="50.1"><tspan x="128" textLength="292" lengthAdjust="spacingAndGlyphs">crecimiento,</tspan> <tspan x="442" textLength="170" lengthAdjust="spacingAndGlyphs">madurez</tspan></text>
+            <text y="1123" font-size="50.1"><tspan x="133" textLength="235" lengthAdjust="spacingAndGlyphs">intelectual,</tspan> <tspan x="393" textLength="231" lengthAdjust="spacingAndGlyphs">imaginación,</tspan></text>
+            <text y="1183.5" font-size="50.1"><tspan x="125" textLength="446" lengthAdjust="spacingAndGlyphs">conocimiento, juicio...</tspan></text>
+            <text y="226.3" font-size="53"><tspan x="1605" textLength="145" lengthAdjust="spacingAndGlyphs">Menos</tspan> <tspan x="1779" textLength="96" lengthAdjust="spacingAndGlyphs">días</tspan></text>
+            <text y="291.7" font-size="53"><tspan x="1603" textLength="54" lengthAdjust="spacingAndGlyphs">de</tspan> <tspan x="1695" textLength="127" lengthAdjust="spacingAndGlyphs">clase</tspan></text>
+            <text y="506" font-size="54"><tspan x="1509" textLength="224" lengthAdjust="spacingAndGlyphs">Reducción</tspan> <tspan x="1769" textLength="60" lengthAdjust="spacingAndGlyphs">de</tspan></text>
+            <text y="561.5" font-size="54"><tspan x="1528" textLength="64" lengthAdjust="spacingAndGlyphs">las</tspan> <tspan x="1619" textLength="282" lengthAdjust="spacingAndGlyphs">interacciones</tspan></text>
+            <text y="617" font-size="54"><tspan x="1528" textLength="20" lengthAdjust="spacingAndGlyphs">y</tspan> <tspan x="1579" textLength="43" lengthAdjust="spacingAndGlyphs">la</tspan> <tspan x="1653" textLength="288" lengthAdjust="spacingAndGlyphs">participación</tspan></text>
+            <text y="771" font-size="52"><tspan x="1635" textLength="281" lengthAdjust="spacingAndGlyphs">Propaganda:</tspan></text>
+            <text y="831" font-size="52"><tspan x="1629" textLength="200" lengthAdjust="spacingAndGlyphs">aprender</tspan> <tspan x="1856" textLength="65" lengthAdjust="spacingAndGlyphs">las</tspan></text>
+            <text y="894" font-size="52"><tspan x="1623" textLength="128" lengthAdjust="spacingAndGlyphs">cosas</tspan> <tspan x="1777" textLength="49" lengthAdjust="spacingAndGlyphs">en</tspan> <tspan x="1857" textLength="85" lengthAdjust="spacingAndGlyphs">pro-</tspan></text>
+            <text y="949" font-size="52"><tspan x="1622" textLength="203" lengthAdjust="spacingAndGlyphs">fundidad</tspan> <tspan x="1853" textLength="62" lengthAdjust="spacingAndGlyphs">ya</tspan></text>
+            <text y="1001.5" font-size="52"><tspan x="1631" textLength="47" lengthAdjust="spacingAndGlyphs">no</tspan> <tspan x="1703" textLength="115" lengthAdjust="spacingAndGlyphs">sirve.</tspan></text>
+            <text y="1130" font-size="48.2"><tspan x="1495" textLength="75" lengthAdjust="spacingAndGlyphs">Nos</tspan> <tspan x="1595" textLength="283" lengthAdjust="spacingAndGlyphs">encontramos</tspan></text>
+            <text y="1187.5" font-size="48.2"><tspan x="1489" textLength="68" lengthAdjust="spacingAndGlyphs">con</tspan> <tspan x="1589" textLength="40" lengthAdjust="spacingAndGlyphs">la</tspan> <tspan x="1658" textLength="225" lengthAdjust="spacingAndGlyphs">obligación</tspan></text>
+            <text y="1246" font-size="48.2"><tspan x="1485" textLength="54" lengthAdjust="spacingAndGlyphs">de</tspan> <tspan x="1569" textLength="188" lengthAdjust="spacingAndGlyphs">repensar</tspan> <tspan x="1773" textLength="137" lengthAdjust="spacingAndGlyphs">nuestra</tspan></text>
+            <text y="1308" font-size="48.2"><tspan x="1501" textLength="223" lengthAdjust="spacingAndGlyphs">disciplina</tspan> <tspan x="1748" textLength="156" lengthAdjust="spacingAndGlyphs">[refinar]</tspan></text>
+          </g>
+        </svg>
+      </div>
+    </figure>
+
+    <h3>Para qué estamos acá</h3>
+    <p>El objetivo del evento es generar <em>ideas y proyectos</em> para mejorar la materia.</p>
+
+    <h3>El contexto</h3>
+    <p>Siempre hay cosas que se pueden mejorar, y eso es parte de reflexionar sobre lo que hacemos. Pero en este caso, además, el contexto actual está (por decirlo de alguna manera) <em>en efervescencia</em>, y eso hace que sea más necesario pensar en estas cosas. Nos presenta tanto amenazas como oportunidades.</p>
+    <p>Un problema central es <em>la motivación</em>, y varias de las amenazas tienen que ver con eso.</p>
+    <ul>
+      <li>Por un lado, tenemos menos días de clase. En parte es por la situación del presupuesto universitario, y este cuatrimestre en particular se sumaron algunos feriados nuevos que no esperábamos.</li>
+      <li>Por otro lado, notamos (junto con docentes de otras materias) que se redujo la participación de los estudiantes, y hay menos interacción con los docentes y entre compañeros. Además del menor tiempo de clase, otro factor que influye en esto es que muchos trabajan de 6 a 8 horas por día, y entonces vienen a cursar y se van, sin tener mucha más vida dentro de la universidad. A eso se suma que a menudo prefieren hacerle sus preguntas a un bot de chat en lugar de a sus compañeros o a los docentes, lo que aumenta el aislamiento.</li>
+      <li>Por último, la tendencia en la industria del software está siendo delegar lo más posible en la inteligencia artificial generativa, en busca de una productividad medida en un sentido muy específico, que tiene que ver con la velocidad de la producción y modificación de código. Eso (entre otras cosas) crea la ilusión de que aprender las cosas en profundidad ya no sirve, y que la curiosidad ya no aporta nada.</li>
+    </ul>
+    <p>Pero esta situación también trae oportunidades. Para empezar, nos obliga a repensar nuestra disciplina, es decir, a <em>refinar cómo la concebimos</em>. Pensar en qué es lo importante de lo que hacemos, qué es lo que valoramos, qué significa que un programa sea un buen programa o que esté bien diseñado, etcétera. También podemos preguntarnos de qué manera usar estas herramientas nuevas (vinculadas a la IA generativa) para llegar más lejos, sin dejar que hagan todo el trabajo por nosotros.</p>
+    <p>Esto nos lleva a una pregunta que nos convoca, y que va más allá de la materia: <em>¿cómo gestionar el uso de los LLMs?</em> Con “<em>gestionar</em>” no me refiero a cosas como “medir el uso de tokens”. Tenemos que responder preguntas como ¿en qué tipo de cosas debería usar (y no usar) IA generativa?, ¿cuánto debería usarla?, ¿cómo hacer para no perder la autonomía ni el control de lo que estoy haciendo?, ¿cómo evitar la <em>rendición cognitiva</em>?</p>
+    <p>A pesar de que la intención no es que el encuentro esté centrado en hablar de estas tecnologías en particular, hice sin embargo un paréntesis sobre eso. Está bueno pensar en <em>para qué</em> queremos tener un ojo puesto en eso, <em>qué queremos lograr</em> y <em>cómo nos gustaría trabajar</em>.</p>
+
+    <figure class="foto foto-angosta">
+      <div class="desplazable">
+        <svg viewBox="0 0 1126 2000" role="img" aria-label="Foto del papel “¿Cómo gestionar el uso de los LLMs?”, con post-its escritos a mano.">
+          <image href="fotos/foto1.webp" width="1126" height="2000"/>
+          <g class="transcripcion">
+            <text y="216" font-size="65.5"><tspan x="175" textLength="120" lengthAdjust="spacingAndGlyphs">¿Cómo</tspan> <tspan x="335" textLength="375" lengthAdjust="spacingAndGlyphs">gestionar</tspan> <tspan x="760" textLength="50" lengthAdjust="spacingAndGlyphs">el</tspan></text>
+            <text y="287" font-size="65.5"><tspan x="205" textLength="80" lengthAdjust="spacingAndGlyphs">uso</tspan> <tspan x="325" textLength="65" lengthAdjust="spacingAndGlyphs">de</tspan> <tspan x="415" textLength="85" lengthAdjust="spacingAndGlyphs">los</tspan> <tspan x="545" textLength="295" lengthAdjust="spacingAndGlyphs">LLMs?</tspan></text>
+            <text y="476.8" font-size="72.3"><tspan x="167" textLength="154" lengthAdjust="spacingAndGlyphs">Para</tspan> <tspan x="362" textLength="203" lengthAdjust="spacingAndGlyphs">seguir</tspan> <tspan x="597" textLength="355" lengthAdjust="spacingAndGlyphs">explorando</tspan></text>
+            <text y="573.8" font-size="72.3"><tspan x="180" textLength="45" lengthAdjust="spacingAndGlyphs">el</tspan> <tspan x="280" textLength="208" lengthAdjust="spacingAndGlyphs">mundo</tspan> <tspan x="532" textLength="78" lengthAdjust="spacingAndGlyphs">de</tspan> <tspan x="651" textLength="87" lengthAdjust="spacingAndGlyphs">los</tspan> <tspan x="775" textLength="187" lengthAdjust="spacingAndGlyphs">objetos</tspan></text>
+            <text y="674.2" font-size="72.3"><tspan x="183" textLength="30" lengthAdjust="spacingAndGlyphs">y</tspan> <tspan x="269" textLength="60" lengthAdjust="spacingAndGlyphs">la</tspan> <tspan x="378" textLength="465" lengthAdjust="spacingAndGlyphs">programación,</tspan> <tspan x="864" textLength="84" lengthAdjust="spacingAndGlyphs">sin</tspan></text>
+            <text y="770.8" font-size="72.3"><tspan x="180" textLength="207" lengthAdjust="spacingAndGlyphs">perder</tspan> <tspan x="410" textLength="240" lengthAdjust="spacingAndGlyphs">nuestra</tspan> <tspan x="682" textLength="302" lengthAdjust="spacingAndGlyphs">autonomía</tspan></text>
+            <text y="933" font-size="71.3"><tspan x="242" textLength="136" lengthAdjust="spacingAndGlyphs">Para</tspan> <tspan x="427" textLength="188" lengthAdjust="spacingAndGlyphs">seguir</tspan> <tspan x="648" textLength="259" lengthAdjust="spacingAndGlyphs">hablando</tspan></text>
+            <text y="1025.5" font-size="71.3"><tspan x="239" textLength="26" lengthAdjust="spacingAndGlyphs">y</tspan> <tspan x="315" textLength="282" lengthAdjust="spacingAndGlyphs">haciendo</tspan> <tspan x="632" textLength="173" lengthAdjust="spacingAndGlyphs">cosas</tspan></text>
+            <text y="1109.5" font-size="71.3"><tspan x="234" textLength="157" lengthAdjust="spacingAndGlyphs">entre</tspan> <tspan x="436" textLength="250" lengthAdjust="spacingAndGlyphs">nosotros</tspan></text>
+            <text y="1260.8" font-size="74.2"><tspan x="180" textLength="161" lengthAdjust="spacingAndGlyphs">Para</tspan> <tspan x="377" textLength="191" lengthAdjust="spacingAndGlyphs">seguir</tspan> <tspan x="604" textLength="289" lengthAdjust="spacingAndGlyphs">mejorando</tspan></text>
+            <text y="1357.2" font-size="74.2"><tspan x="188" textLength="257" lengthAdjust="spacingAndGlyphs">nuestras</tspan> <tspan x="492" textLength="424" lengthAdjust="spacingAndGlyphs">herramientas,</tspan></text>
+            <text y="1444.2" font-size="74.2"><tspan x="189" textLength="28" lengthAdjust="spacingAndGlyphs">y</tspan> <tspan x="260" textLength="105" lengthAdjust="spacingAndGlyphs">que</tspan> <tspan x="406" textLength="103" lengthAdjust="spacingAndGlyphs">nos</tspan> <tspan x="545" textLength="79" lengthAdjust="spacingAndGlyphs">de</tspan> <tspan x="659" textLength="153" lengthAdjust="spacingAndGlyphs">gusto</tspan></text>
+            <text y="1541.2" font-size="74.2"><tspan x="192" textLength="218" lengthAdjust="spacingAndGlyphs">usarlas</tspan></text>
+            <text y="1706" font-size="73.2"><tspan x="222" textLength="129" lengthAdjust="spacingAndGlyphs">Para</tspan> <tspan x="376" textLength="174" lengthAdjust="spacingAndGlyphs">seguir</tspan> <tspan x="590" textLength="269" lengthAdjust="spacingAndGlyphs">sintiendo</tspan></text>
+            <text y="1788.5" font-size="73.2"><tspan x="218" textLength="354" lengthAdjust="spacingAndGlyphs">satisfacción</tspan> <tspan x="614" textLength="95" lengthAdjust="spacingAndGlyphs">con</tspan> <tspan x="750" textLength="46" lengthAdjust="spacingAndGlyphs">lo</tspan></text>
+            <text y="1865" font-size="73.2"><tspan x="211" textLength="97" lengthAdjust="spacingAndGlyphs">que</tspan> <tspan x="339" textLength="246" lengthAdjust="spacingAndGlyphs">hacemos</tspan></text>
+          </g>
+        </svg>
+      </div>
+    </figure>
+
+    <h3 id="actitud">Con qué actitud encaramos esto</h3>
+    <p>Una buena forma de orientarnos es preguntarnos cuál debería ser el “resultado” más importante de la educación universitaria. Sería un error si lo fueran las notas o el título en sí mismo, porque eso nos llevaría a desvalorizar todo lo que implique un esfuerzo intelectual más allá del mínimo necesario para poder aprobar (de alguna manera, probablemente engañosa aun si es legal). En cambio, lo importante es lo que nos pasa a quienes venimos a estudiar acá: que crezcamos como personas, que maduremos intelectualmente, que desarrollemos la imaginación, el conocimiento y el juicio.</p>
+    <p>Docentes y estudiantes compartimos este <em>proyecto intelectual común</em>, y por eso tenemos que seguir pensando entre todos en esto que hacemos.</p>
+    <hr />
+    <p>Tiene sentido, entonces, repensar algunos aspectos de la materia, empezando por los más básicos:</p>
+    <p class="pregunta"><strong>¿Para qué aprender programación con objetos? ¿Qué valor nos da haber cursado Objetos&nbsp;1?</strong></p>
+    <p>Yo creo que ese valor existe, pero me parece esencial pensarlo en conjunto, y ver cómo podemos explicitarlo. Con esas preguntas arrancamos la primera parte del brainstorming.</p>
+  </section>
+
+  <section id="parte-1" aria-labelledby="parte-1-titulo">
+    <h2 id="parte-1-titulo">Brainstorming sobre el propósito de Objetos&nbsp;1</h2>
+    <p>El objetivo de esta primera sesión fue pensar en torno a la pregunta <em>¿Qué cosas deberían formar parte del propósito de Objetos&nbsp;1, en el contexto actual?</em></p>
+
+    <p>Para ayudar a pensar en esto, hubo algunas preguntas disparadoras: </p>
+    <ul>
+      <li>¿Qué te gustó de tu cursada? ¿Qué te acordás?</li>
+      <li>¿Qué te pareció interesante?</li>
+      <li>¿Qué conceptos o cosas que aprendiste en la materia usaste después?</li>
+      <li>¿Qué te cambió la manera de pensar, más allá de que lo hayas usado o no?</li>
+      <li>¿Qué te había resultado incómodo durante la cursada?</li>
+      <li>¿Qué cosas, que no tenían que ver con los contenidos, ayudaron o te dificultaron la cursada?</li>
+      <li>¿Qué aprendiste por tu cuenta (o en otros lugares, fuera de la materia), que te parecería interesante incluir?</li>
+      <li>¿Qué deberían poder hacer por su cuenta quienes cursaron Objetos&nbsp;1, dentro de unos años, cuando ya se hayan olvidado de los detalles?</li>
+      <li>Si la materia fuera una historia, ¿cuál sería su moraleja?</li>
+    </ul>
+
+    <hr />
+
+    <p>Después de la discusión grupal, hicimos una puesta en común en el pizarrón. Este es un esquema del resumen que quedó anotado:</p>
+    <figure class="foto diagrama-pizarron">
+      <div class="desplazable">
+        <svg viewBox="0 0 960 425" role="group" aria-label="Resumen en el pizarrón de la Parte I: un mapa de ideas con tres temas, sus ideas y algunas ideas sueltas.">
+          <defs>
+            <marker id="flecha-pizarron" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="9" markerHeight="9"
+                    orient="auto" markerUnits="userSpaceOnUse">
+              <path d="M1 1L9 5L1 9" fill="none" stroke="#333" stroke-width="1.6"/>
+            </marker>
+          </defs>
+          <g font-family="'Noto Sans', sans-serif" font-size="16" fill="#222">
+
+            <!-- ¿Para qué objetos? -->
+            <g>
+              <text class="tema" x="335" text-anchor="middle"><tspan x="335" y="74">¿Para qué</tspan><tspan x="335" y="96">objetos?</tspan></text>
+              <text x="460" y="22" font-size="13" fill="#666">(es una)</text>
+              <text x="460" y="42">Forma de entender un dominio / manera de pensar</text>
+              <text x="460" y="80">Identificar patrones comunes y refactorizar</text>
+              <text x="460" y="118">Desarrollo del <tspan text-decoration="underline">criterio</tspan></text>
+              <text x="670" y="110">comprender las herramientas<tspan x="677" y="129">y conceptos (y sus limitaciones)</tspan></text>
+              <text x="215" text-anchor="middle"><tspan x="215" y="140">Qué vs.</tspan><tspan x="215" y="159">cómo</tspan></text>
+            </g>
+
+            <!-- Propósitos de Objetos 1 -->
+            <g>
+              <text class="tema" x="335" text-anchor="middle"><tspan x="335" y="222">Propósitos</tspan><tspan x="335" y="244">de Objetos 1</tspan></text>
+              <text x="460" y="174">Aprender a trabajar en equipo</text>
+              <text x="460" y="208">Mostrar otras formas de pensar la programación</text>
+              <text x="460" y="242">Transmitir la importancia de aprender objetos</text>
+              <text x="460" y="276">No perder el contacto humano</text>
+              <text x="170" text-anchor="middle"><tspan x="170" y="292">Hablar sobre</tspan><tspan x="170" y="311">las consecuencias</tspan><tspan x="170" y="330">de “usar mal”</tspan><tspan x="170" y="349">la IA</tspan></text>
+            </g>
+
+            <!-- Motivación de los estudiantes -->
+            <g>
+              <text class="tema" x="335" text-anchor="middle"><tspan x="335" y="364">Motivación de</tspan><tspan x="335" y="386">los estudiantes</tspan></text>
+              <text x="460" y="332">Miedo a equivocarse</text>
+              <text x="661" y="332" font-size="15">(ayudar a perderlo)</text>
+              <text x="460" y="370">Ayuda hacer las cosas en grupo</text>
+              <text x="782" font-size="13" text-anchor="middle"><tspan x="782" y="356">Es la primera</tspan><tspan x="782" y="371">materia con</tspan><tspan x="782" y="386">trabajo en equipo</tspan></text>
+              <text x="852" fill="#2f9a6a"><tspan x="852" y="362">Pair</tspan><tspan x="852" y="381">programming</tspan></text>
+              <text x="460" y="408">Seguimiento individual <tspan font-size="14">(ej. que un colaborador se acerque)</tspan></text>
+            </g>
+
+            <!-- Ideas sueltas, a la izquierda -->
+            <g>
+              <text x="30" y="95">Desarrollo<tspan x="42" y="114">iterativo e</tspan><tspan x="42" y="133">incremental</tspan></text>
+              <text x="30" y="200">Proceso<tspan x="36" y="219">creativo</tspan></text>
+              <text class="tema" x="125" y="222" text-decoration="underline">TDD</text>
+              <text x="0" y="264">Pensar<tspan x="0" y="282" font-size="14">“de a poco”</tspan></text>
+            </g>
+          </g>
+          <!-- Flechas -->
+          <g fill="none" stroke="#333" stroke-width="1.4" stroke-linecap="round" marker-end="url(#flecha-pizarron)" aria-hidden="true">
+            <path d="M389 74L452 38"/>
+            <path d="M391 86L452 75"/>
+            <path d="M389 98L452 112"/>
+            <path d="M283 96L248 128"/>
+            <path d="M630 113L662 107"/>
+            <path d="M402 218L452 170"/>
+            <path d="M404 228L452 204"/>
+            <path d="M404 238L452 238"/>
+            <path d="M402 248L452 271"/>
+            <path d="M270 240L240 278"/>
+            <path d="M415 358Q432 310 454 282"/>
+            <path d="M415 366L452 328"/>
+            <path d="M417 376L452 366"/>
+            <path d="M415 388L452 403"/>
+            <path d="M623 327L653 327"/>
+            <path d="M14 248C2 205 2 150 22 122"/>
+          </g>
+          <g fill="none" stroke-width="1.4" stroke-linecap="round" aria-hidden="true">
+            <path d="M702 365Q715 370 724 367" stroke="#9aa0a6"/>
+            <path d="M840 368L848 368" stroke="#2f9a6a"/>
+            <!-- une ¿Para qué objetos? con Propósitos de Objetos 1 -->
+            <path d="M335 111q5 3 0 6 t0 6 t0 6 t0 6 t0 6 t0 6 t0 6 t0 6 t0 6 t0 6 t0 6 t0 6 t0 6 t0 6" style="stroke: var(--acento)"/>
+          </g>
+        </svg>
+
+      </div>
+    </figure>
+
+    <p>Nos pareció que la materia es importante por razones que exceden a sus contenidos específicos (si bien estos son esenciales, ya que son los que hacen que la materia sea lo que es). Por un lado, porque cubre temas que son más generales (al menos si los estudiantes logran entenderlos en el nivel de abstracción adecuado). Por otro lado, su ubicación dentro de la carrera (al ser una materia más o menos inicial) nos da la responsabilidad de empezar a presentar algunos temas transversales, como el trabajo en equipo.</p>
+
+    <p>Una cosa que se mencionó, al respecto del desarrollo del criterio (y, en particular, de conocer las limitaciones de las herramientas), es que está bueno que las herramientas vayan apareciendo de manera incremental durante la cursada. De esa manera se entiende mejor la razón de ser de cada una, y se puede identificar mejor el valor que aporta cada una de ellas.</p>
+
+    <h3>Sobre TDD</h3>
+    <p>Uno de los últimos temas que aparecieron fue TDD. Me gustaría comentar algunas cosas que charlamos sobre eso, porque no quedaron anotadas.</p>
+    <p>Los pasos concretos de TDD son una manera de responder a algunas necesidades que tenemos al programar. Reconocerlas es un aprendizaje general, que sigue siendo válido aunque no usemos ese proceso:</p>
+    <ol>
+      <li><strong>Separar la implementación del dominio y ponerla a su servicio.</strong> Empezamos escribiendo la prueba, que especifica <em>qué</em> debe hacer el sistema en un contexto dado (y no <em>cómo</em> lo hace). Así, los conceptos del dominio aparecen primero, y la implementación queda subordinada a ellos.</li>
+      <li><strong>Distinguir dos tipos de cambios.</strong> Los que modifican el comportamiento del programa, y los que modifican su estructura sin cambiar su comportamiento (los <em>refactorings</em>).</li>
+      <li><strong>Automatizar la verificación de lo que hacemos.</strong> Las pruebas nos dan una devolución inmediata sobre si lo que hicimos coincide con lo que pensamos (si el <em>cómo</em> cumple con el <em>qué</em> que entendimos). Y como las volvemos a ejecutar después de cada cambio, nos avisan si rompimos algo que ya funcionaba, así que podemos seguir haciendo evolucionar el sistema sin regresiones.</li>
+      <li><strong>Ordenar el desarrollo.</strong> Necesitamos un proceso, un orden que responda a lo que entendemos sobre la programación (entre otras cosas, a las ideas anteriores). TDD, al darnos un proceso iterativo e incremental, ordena el ciclo de desarrollo. En otros contextos, el proceso podría ser distinto, pero tendría que seguir respondiendo a las mismas necesidades.</li>
+    </ol>
+
+    <hr />
+
+    <p>Luego del brainstorming, presenté brevemente el enfoque que tenemos actualmente para dar la materia, que veremos en la sección siguiente.</p>
+  </section>
+
+  <section id="enfoque" aria-labelledby="enfoque-titulo">
+    <h2 id="enfoque-titulo">El enfoque actual de la materia</h2>
+
+    <p>La presentación estuvo organizada en dos áreas: lo que tiene que ver con el <em>paradigma de objetos</em> en particular, y lo que tiene que ver con la <em>programación en general</em>. Las dos áreas están muy relacionadas, y muchas de las ideas de un lado tienen su correlato en el otro.</p>
+
+    <figure class="foto foto-ancha">
+      <div class="desplazable">
+        <svg viewBox="0 0 2000 1409" role="img" aria-label="Foto del mapa sobre el enfoque actual de la materia, con post-its escritos a mano.">
+          <image href="fotos/foto2.webp" width="2000" height="1409"/>
+          <g class="transcripcion">
+            <text y="800.5" font-size="59.7"><tspan x="666" textLength="290" lengthAdjust="spacingAndGlyphs">Paradigma</tspan></text>
+            <text y="874.5" font-size="59.7"><tspan x="658" textLength="67" lengthAdjust="spacingAndGlyphs">de</tspan> <tspan x="771" textLength="183" lengthAdjust="spacingAndGlyphs">objetos</tspan></text>
+            <text y="233.5" font-size="50.1"><tspan x="399" textLength="218" lengthAdjust="spacingAndGlyphs">Protocolo</tspan> <tspan x="650" textLength="63" lengthAdjust="spacingAndGlyphs">por</tspan></text>
+            <text y="293.5" font-size="50.1"><tspan x="406" textLength="123" lengthAdjust="spacingAndGlyphs">sobre</tspan> <tspan x="558" textLength="70" lengthAdjust="spacingAndGlyphs">la</tspan></text>
+            <text y="341" font-size="50.1"><tspan x="412" textLength="339" lengthAdjust="spacingAndGlyphs">implementación</tspan></text>
+            <text y="519" font-size="41.9"><tspan x="764" textLength="103" lengthAdjust="spacingAndGlyphs">QUÉ</tspan> <tspan x="906" textLength="56" lengthAdjust="spacingAndGlyphs">vs.</tspan> <tspan x="981" textLength="116" lengthAdjust="spacingAndGlyphs">CÓMO</tspan></text>
+            <text y="511.5" font-size="50.1"><tspan x="139" textLength="201" lengthAdjust="spacingAndGlyphs">Queremos</tspan> <tspan x="366" textLength="171" lengthAdjust="spacingAndGlyphs">trabajar</tspan></text>
+            <text y="566" font-size="50.1"><tspan x="137" textLength="264" lengthAdjust="spacingAndGlyphs">directamente</tspan> <tspan x="426" textLength="98" lengthAdjust="spacingAndGlyphs">sobre</tspan></text>
+            <text y="626" font-size="50.1"><tspan x="147" textLength="52" lengthAdjust="spacingAndGlyphs">los</tspan> <tspan x="235" textLength="159" lengthAdjust="spacingAndGlyphs">objetos</tspan></text>
+            <text y="948" font-size="53.9"><tspan x="135" textLength="200" lengthAdjust="spacingAndGlyphs">Objetos</tspan> <tspan x="364" textLength="111" lengthAdjust="spacingAndGlyphs">como</tspan></text>
+            <text y="1016" font-size="53.9"><tspan x="137" textLength="276" lengthAdjust="spacingAndGlyphs">herramienta</tspan> <tspan x="439" textLength="47" lengthAdjust="spacingAndGlyphs">de</tspan></text>
+            <text y="1077" font-size="53.9"><tspan x="187" textLength="227" lengthAdjust="spacingAndGlyphs">modelado</tspan></text>
+            <text y="1073" font-size="46.2"><tspan x="645" textLength="264" lengthAdjust="spacingAndGlyphs">Presentación</tspan></text>
+            <text y="1130" font-size="46.2"><tspan x="638" textLength="311" lengthAdjust="spacingAndGlyphs">pura/autónoma</tspan></text>
+            <text y="1179.5" font-size="46.2"><tspan x="653" textLength="203" lengthAdjust="spacingAndGlyphs">y minimal</tspan></text>
+            <text y="1239.5" font-size="46.2"><tspan x="629" textLength="61" lengthAdjust="spacingAndGlyphs">del</tspan> <tspan x="723" textLength="215" lengthAdjust="spacingAndGlyphs">paradigma</tspan></text>
+            <text y="776.2" font-size="53"><tspan x="1152" textLength="303" lengthAdjust="spacingAndGlyphs">Programación</tspan></text>
+            <text y="834.7" font-size="53"><tspan x="1177" textLength="55" lengthAdjust="spacingAndGlyphs">en</tspan> <tspan x="1257" textLength="140" lengthAdjust="spacingAndGlyphs">general</tspan></text>
+            <text y="250" font-size="50.1"><tspan x="1161" textLength="188" lengthAdjust="spacingAndGlyphs">Cambios</tspan> <tspan x="1373" textLength="49" lengthAdjust="spacingAndGlyphs">en</tspan> <tspan x="1453" textLength="31" lengthAdjust="spacingAndGlyphs">el</tspan></text>
+            <text y="305" font-size="50.1"><tspan x="1165" textLength="340" lengthAdjust="spacingAndGlyphs">comportamiento</tspan></text>
+            <text y="360" font-size="50.1"><tspan x="1282" textLength="53" lengthAdjust="spacingAndGlyphs">vs.</tspan></text>
+            <text y="408" font-size="50.1"><tspan x="1166" textLength="47" lengthAdjust="spacingAndGlyphs">en</tspan> <tspan x="1242" textLength="42" lengthAdjust="spacingAndGlyphs">la</tspan> <tspan x="1310" textLength="201" lengthAdjust="spacingAndGlyphs">estructura</tspan></text>
+            <text y="470" font-size="50.1"><tspan x="1193" textLength="276" lengthAdjust="spacingAndGlyphs">(refactorings)</tspan></text>
+            <text y="139" font-size="53.9"><tspan x="1591" textLength="50" lengthAdjust="spacingAndGlyphs">Lo</tspan> <tspan x="1659" textLength="238" lengthAdjust="spacingAndGlyphs">declarativo</tspan></text>
+            <text y="193.5" font-size="53.9"><tspan x="1583" textLength="76" lengthAdjust="spacingAndGlyphs">por</tspan> <tspan x="1683" textLength="120" lengthAdjust="spacingAndGlyphs">sobre</tspan> <tspan x="1827" textLength="40" lengthAdjust="spacingAndGlyphs">lo</tspan></text>
+            <text y="251.5" font-size="53.9"><tspan x="1589" textLength="235" lengthAdjust="spacingAndGlyphs">imperativo</tspan></text>
+            <text y="401" font-size="44.3"><tspan x="1608" textLength="277" lengthAdjust="spacingAndGlyphs">Programación</tspan></text>
+            <text y="455.5" font-size="44.3"><tspan x="1619" textLength="173" lengthAdjust="spacingAndGlyphs">dirigida</tspan> <tspan x="1815" textLength="68" lengthAdjust="spacingAndGlyphs">por</tspan></text>
+            <text y="512.5" font-size="44.3"><tspan x="1626" textLength="161" lengthAdjust="spacingAndGlyphs">pruebas</tspan> <tspan x="1804" textLength="114" lengthAdjust="spacingAndGlyphs">(TDD)</tspan></text>
+            <text y="699.7" font-size="51.1"><tspan x="1589" textLength="236" lengthAdjust="spacingAndGlyphs">Valoramos</tspan> <tspan x="1859" textLength="48" lengthAdjust="spacingAndGlyphs">la</tspan></text>
+            <text y="761.8" font-size="51.1"><tspan x="1591" textLength="291" lengthAdjust="spacingAndGlyphs">simplicidad</tspan></text>
+            <text y="810.7" font-size="51.1"><tspan x="1591" textLength="60" lengthAdjust="spacingAndGlyphs">(en</tspan> <tspan x="1670" textLength="29" lengthAdjust="spacingAndGlyphs">el</tspan> <tspan x="1720" textLength="123" lengthAdjust="spacingAndGlyphs">sentido</tspan> <tspan x="1857" textLength="45" lengthAdjust="spacingAndGlyphs">de</tspan></text>
+            <text y="858.3" font-size="51.1"><tspan x="1608" textLength="129" lengthAdjust="spacingAndGlyphs">reducir</tspan> <tspan x="1764" textLength="61" lengthAdjust="spacingAndGlyphs">las</tspan> <tspan x="1847" textLength="83" lengthAdjust="spacingAndGlyphs">com-</tspan></text>
+            <text y="907.2" font-size="51.1"><tspan x="1608" textLength="196" lengthAdjust="spacingAndGlyphs">plicaciones</tspan> <tspan x="1832" textLength="85" lengthAdjust="spacingAndGlyphs">acci-</tspan></text>
+            <text y="960.3" font-size="51.1"><tspan x="1605" textLength="185" lengthAdjust="spacingAndGlyphs">dentales)</tspan></text>
+            <text y="1087" font-size="48.2"><tspan x="1063" textLength="40" lengthAdjust="spacingAndGlyphs">El</tspan> <tspan x="1128" textLength="232" lengthAdjust="spacingAndGlyphs">programa</tspan></text>
+            <text y="1151" font-size="48.2"><tspan x="1063" textLength="79" lengthAdjust="spacingAndGlyphs">"es</tspan> <tspan x="1164" textLength="39" lengthAdjust="spacingAndGlyphs">lo</tspan> <tspan x="1227" textLength="75" lengthAdjust="spacingAndGlyphs">que</tspan></text>
+            <text y="1205.5" font-size="48.2"><tspan x="1067" textLength="110" lengthAdjust="spacingAndGlyphs">está</tspan> <tspan x="1196" textLength="266" lengthAdjust="spacingAndGlyphs">ejecutándose"</tspan></text>
+            <text y="1133.2" font-size="54.9"><tspan x="1567" textLength="349" lengthAdjust="spacingAndGlyphs">Representación</tspan></text>
+            <text y="1188.7" font-size="54.9"><tspan x="1601" textLength="250" lengthAdjust="spacingAndGlyphs">(ejecutable)</tspan></text>
+            <text y="1250.3" font-size="54.9"><tspan x="1553" textLength="65" lengthAdjust="spacingAndGlyphs">del</tspan> <tspan x="1646" textLength="278" lengthAdjust="spacingAndGlyphs">conocimiento</tspan></text>
+            <text y="1306.8" font-size="54.9"><tspan x="1547" textLength="114" lengthAdjust="spacingAndGlyphs">sobre</tspan> <tspan x="1683" textLength="46" lengthAdjust="spacingAndGlyphs">un</tspan> <tspan x="1754" textLength="161" lengthAdjust="spacingAndGlyphs">dominio</tspan></text>
+          </g>
+        </svg>
+      </div>
+    </figure>
+
+    <h3>Objetos como herramienta de modelado</h3>
+    <p>Vemos a los objetos como una herramienta de modelado, y no como una mera estructura computacional (por ejemplo, como un “tipo de dato compuesto”). Esto va de la mano con la manera en que entendemos la programación en general: un programa es una <em>representación</em> (ejecutable) del conocimiento que tenemos sobre un dominio de interés. Por eso hablamos de <em>modelado</em>. No nos alcanza con que nuestros programas “ejecuten bien”, también nos importa que sean un buen modelo.</p>
+    <p>Una consecuencia de esto es que <em>cualquier cosa <strong>puede</strong> representarse como objeto</em>.</p>
+    <p>Bajo este enfoque, afirmaciones como “los números no deberían ser objetos” o “las clases no son objetos” no tienen mucho sentido. Usamos objetos y mensajes para representar todas esas cosas, e incluso otras que tradicionalmente se representan por fuera del paradigma. Un ejemplo de esto es el <code>if</code>, que representamos como mensaje (y esto requiere, a su vez, que los booleanos y los bloques sean objetos, etc.).</p>
+    <p>TDD también se relaciona con esto. Si el programa representa lo que sabemos sobre un dominio, programar es aprender sobre ese dominio, y por eso el desarrollo debería ser iterativo e incremental. En este sentido, las pruebas representan reglas del dominio. Sin las pruebas, ese conocimiento queda tácito, “en nuestra mente”. Entonces, los nombres de las pruebas deberían permitir leer las reglas principales del dominio.</p>
+
+    <h3>Una presentación pura y minimal</h3>
+    <p>Presentamos el paradigma de manera <em>pura</em> (o autónoma, en el sentido de que no depende de conceptos de otros paradigmas), y <em>minimal</em> (sin mostrar conceptos antes de que sean necesarios). Esto se relaciona con algo que valoramos de la programación en general: <em>la simplicidad</em>, en el sentido de reducir las complicaciones accidentales (por ejemplo, resolver las cosas de forma <em>paradigmática</em>, sin agregar sintaxis nueva, y elegir la abstracción más simple entre las apropiadas).</p>
+    <p>Una consecuencia de esto es que <em>toda representación <strong>debe</strong> ser en términos de objetos</em>.</p>
+    <p>Por eso, entre otras razones, empezamos trabajando con objetos sin clases. A las clases llegamos después, como una solución que derivamos desde el propio paradigma cuando aparecen las limitaciones de trabajar con objetos sueltos. Lo mismo pasa con el polimorfismo, que vemos antes que las clases y sin haber visto subclasificación.</p>
+
+
+    <h3>Trabajar directamente sobre los objetos</h3>
+    <p>Hay dos maneras de entender qué es un programa. Una es pensar que programar es editar texto, y que el programa es un artefacto estático que después se compila y se ejecuta. La que adoptamos nosotros es que el programa <em>es lo que está ejecutándose</em>, y entonces podemos modificarlo, e interactuar con él, mientras se ejecuta.</p>
+    <p>Esto también tiene que ver con el paradigma de objetos, pues los objetos solo existen en tiempo de ejecución. Por lo tanto, la única manera de trabajar directamente sobre ellos es programar mientras el programa se ejecuta. Por eso usamos el debugger para programar, vemos la estructura de nuestros objetos y evaluamos código de manera instantánea por medio de los inspectores, etc.</p>
+    <p>En el mismo sentido, pensamos las operaciones sobre el programa en un nivel de abstracción mayor que el textual, identificando sus elementos y operando sobre ellos (por ejemplo, usando <em>refactorings</em> automatizados).</p>
+
+    <h3>Qué vs. cómo</h3>
+    <p>Hay una idea que atraviesa a las dos áreas: la distinción entre el <em>qué</em> y el <em>cómo</em>. En objetos, aparece en la diferencia entre el protocolo de un objeto y su implementación interna (siempre poniendo el protocolo antes que los detalles de implementación). En la programación en general, aparece al preferir lo declarativo a lo imperativo, y en la distinción entre los cambios que modifican el comportamiento de un programa y los que modifican su estructura manteniendo ese comportamiento (los <em>refactorings</em>).</p>
+
+    <hr />
+
+    <p>Por último, solemos darle prioridad a lo conceptual por sobre lo técnico. Por ejemplo, pensamos que entender la historia de las herramientas que usamos es parte de nuestra formación. Cuidamos el vocabulario, porque pensamos que, si entendemos un concepto, podemos explicarlo con las palabras adecuadas.</p>
+
+    <p>Muchas de estas ideas ya habían aparecido en la sección anterior.</p>
+
+  </section>
+
+  <section id="parte-2" aria-labelledby="parte-2-titulo">
+    <h2 id="parte-2-titulo">Brainstorming sobre cómo acercar la materia a su propósito</h2>
+    <p>Ahora que teníamos más claro qué queremos lograr, el objetivo de esta segunda sesión fue pensar en <em>cómo</em>, en torno a la pregunta <em>¿Qué podemos hacer, en concreto, para acercar la materia a ese propósito, teniendo en cuenta el contexto actual?</em></p>
+
+    <p>Para ayudar a pensar en esto, hubo algunas preguntas disparadoras:</p>
+    <ul>
+      <li>¿Qué ejercicios podríamos proponer?</li>
+      <li>¿Qué tipo de actividades podríamos hacer?</li>
+      <li>¿De qué manera podríamos mejorar Cuis, o las herramientas que tenemos en Cuis, para que estén más acordes a los objetivos de la materia?</li>
+      <li>¿Tendríamos que cambiar la modalidad de algún trabajo?</li>
+      <li>¿Tendríamos que cambiar la modalidad de evaluación?</li>
+      <li>¿Qué proyecto o experimento te entusiasma? ¿Qué tenés ganas de hacer?</li>
+    </ul>
+
+    <p>La respuesta a ese <em>cómo</em> tiene que ser una respuesta situada, que tome en cuenta las limitaciones, los desafíos y las oportunidades del contexto. Así que también hubo algunas preguntas al respecto:</p>
+    <ul>
+      <li>¿Qué limitaciones podrían impedir o dificultar implementar una idea?</li>
+      <li>¿Qué características del contexto hacen más difíciles algunas ideas, o hacen necesarias cosas que en otro contexto no harían falta?</li>
+      <li>¿Qué oportunidades del contexto actual se podrían aprovechar?</li>
+    </ul>
+
+    <hr />
+
+    <p>Al terminar el trabajo en grupos, juntamos en el pizarrón los post-its con las ideas que surgieron, agrupándolos por tema. En algunos, anotamos también quiénes tenían ganas o interés de trabajar en eso.</p>
+    <figure class="foto pizarron">
+      <div class="desplazable">
+        <div class="lienzo">
+          <label for="postit-ninguno" class="fondo"><img src="fotos/pizarron-parte2.webp" width="2880" height="1095" alt="Foto del pizarrón de la Parte II, con los post-its."></label>
+          <input type="radio" name="postit" id="postit-ninguno" checked aria-label="Ningún post-it">
+          <ul class="postits">
+            <li style="--x:17.00%;--y:1.92%;--w:3.68%;--h:9.60%;--color:#fdd26e;--lado:10.2rem;anchor-name:--postit-1"><input type="radio" name="postit" id="postit-1" aria-labelledby="postit-1-texto"><label for="postit-1" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-1-texto" style="position-anchor:--postit-1"><span>¿Cómo gestionar el uso de los LLMs? (/ agentes de IA generativa)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:21.21%;--y:7.95%;--w:3.75%;--h:8.74%;--color:#cde873;--lado:11.7rem;anchor-name:--postit-2"><input type="radio" name="postit" id="postit-2" aria-labelledby="postit-2-texto"><label for="postit-2" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-2-texto" style="position-anchor:--postit-2"><span>Pensar en material para pasar que además sirva para guiar a un LLM para ayudar a estudiar</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:25.31%;--y:8.08%;--w:3.73%;--h:8.94%;--color:#cde873;--lado:12.7rem;anchor-name:--postit-3"><input type="radio" name="postit" id="postit-3" aria-labelledby="postit-3-texto"><label for="postit-3" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-3-texto" style="position-anchor:--postit-3"><span>Experimento: registrar los usos de IA de los estudiantes, para construir un criterio compartido sobre su uso</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:29.42%;--y:7.88%;--w:3.73%;--h:8.28%;--color:#cde873;--lado:13.7rem;anchor-name:--postit-4"><input type="radio" name="postit" id="postit-4" aria-labelledby="postit-4-texto"><label for="postit-4" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-4-texto" style="position-anchor:--postit-4"><span>Experimento: ejercicio en donde pueden usar IA, pero deben compartirnos un link a la sesión (¿Qué modelo gratuito se podría usar?)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:33.55%;--y:7.48%;--w:3.70%;--h:8.74%;--color:#cde873;--lado:12.7rem;anchor-name:--postit-5"><input type="radio" name="postit" id="postit-5" aria-labelledby="postit-5-texto"><label for="postit-5" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-5-texto" style="position-anchor:--postit-5"><span>LLM personalizado para sólo aceptar peticiones no ambiguas usando el vocabulario de la materia (experimento)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:38.41%;--y:2.38%;--w:3.75%;--h:9.47%;--color:#cde873;--lado:11.0rem;anchor-name:--postit-6"><input type="radio" name="postit" id="postit-6" aria-labelledby="postit-6-texto"><label for="postit-6" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-6-texto" style="position-anchor:--postit-6"><span>Guía simple y minimal de los conceptos y vocabulario de la materia [Glosario]</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:21.64%;--y:18.21%;--w:3.78%;--h:7.62%;--color:#f4f07c;--lado:9.6rem;anchor-name:--postit-7"><input type="radio" name="postit" id="postit-7" aria-labelledby="postit-7-texto"><label for="postit-7" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-7-texto" style="position-anchor:--postit-7"><span>Tener un agente de IA desarrollado por la materia</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:25.42%;--y:18.21%;--w:3.80%;--h:7.62%;--color:#f4f07c;--lado:11.4rem;anchor-name:--postit-8"><input type="radio" name="postit" id="postit-8" aria-labelledby="postit-8-texto"><label for="postit-8" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-8-texto" style="position-anchor:--postit-8"><span>Taller/clase sobre concientización del uso de la IA, con ejercicios</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:21.91%;--y:29.60%;--w:3.55%;--h:8.87%;--color:#f4f07c;--lado:10.9rem;anchor-name:--postit-9"><input type="radio" name="postit" id="postit-9" aria-labelledby="postit-9-texto"><label for="postit-9" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-9-texto" style="position-anchor:--postit-9"><span>Definir reglas y buenas prácticas claras y específicas sobre el uso del LLM</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="izq" style="--x:6.47%;--y:23.18%;--w:3.83%;--h:9.74%;--color:#cde873;--lado:9.0rem;anchor-name:--postit-10"><input type="radio" name="postit" id="postit-10" aria-labelledby="postit-10-texto"><label for="postit-10" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-10-texto" style="position-anchor:--postit-10"><span>Preguntas para detectar bloqueos/frustrados</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:13.17%;--y:23.31%;--w:3.80%;--h:8.15%;--color:#f4f07c;--lado:11.3rem;anchor-name:--postit-11"><input type="radio" name="postit" id="postit-11" aria-labelledby="postit-11-texto"><label for="postit-11" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-11-texto" style="position-anchor:--postit-11"><span>Realizar preguntas conceptuales en clase a todos los grupos formados anteriormente</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="izq" style="--x:6.70%;--y:34.04%;--w:4.03%;--h:6.69%;--color:#f4f07c;--lado:9.0rem;anchor-name:--postit-12"><input type="radio" name="postit" id="postit-12" aria-labelledby="postit-12-texto"><label for="postit-12" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-12-texto" style="position-anchor:--postit-12"><span>Recap de las clases anteriores</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="lado" style="--x:10.96%;--y:34.70%;--w:3.78%;--h:26.82%;--color:#f2e6b4;--lado:21.8rem;anchor-name:--postit-13"><input type="radio" name="postit" id="postit-13" aria-labelledby="postit-13-texto"><label for="postit-13" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-13-texto" style="position-anchor:--postit-13"><span>Afianzar teoría antes de seguir profundizando, para terminar de entenderlo con práctica<span class="flecha">↓</span>Hacer un pequeño multiple choice (3 preguntas máx.) a responder en clase, para ver qué temas fundamentales están flojos. Quizás hacer una puesta en común luego para aclarar estos temas antes de seguir avanzando con temas nuevos<span class="flecha">↓</span>Y así tener más práctica en temas como colecciones</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:15.34%;--y:34.70%;--w:3.65%;--h:8.81%;--color:#cde873;--lado:10.2rem;anchor-name:--postit-14"><input type="radio" name="postit" id="postit-14" aria-labelledby="postit-14-texto"><label for="postit-14" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-14-texto" style="position-anchor:--postit-14"><span>Medir la temperatura del curso (métricas / nivel de seguimiento)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:20.50%;--y:44.70%;--w:3.75%;--h:9.54%;--color:#fdd26e;--lado:10.9rem;anchor-name:--postit-15"><input type="radio" name="postit" id="postit-15" aria-labelledby="postit-15-texto"><label for="postit-15" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-15-texto" style="position-anchor:--postit-15"><span>¿Cómo lograr que los estudiantes estén motivados con lo que están haciendo?</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:23.00%;--y:53.91%;--w:3.68%;--h:9.40%;--color:#cde873;--lado:10.2rem;anchor-name:--postit-16"><input type="radio" name="postit" id="postit-16" aria-labelledby="postit-16-texto"><label for="postit-16" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-16-texto" style="position-anchor:--postit-16"><span>Ejemplos/sistemas más reales o profesionales</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:19.62%;--y:63.97%;--w:3.78%;--h:9.93%;--color:#f4f07c;--lado:9.8rem;anchor-name:--postit-17"><input type="radio" name="postit" id="postit-17" aria-labelledby="postit-17-texto"><label for="postit-17" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-17-texto" style="position-anchor:--postit-17"><span>Algún proyecto más visual para ver cambios en tiempo real</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:23.40%;--y:63.97%;--w:3.60%;--h:9.93%;--color:#cde873;--lado:11.6rem;anchor-name:--postit-18"><input type="radio" name="postit" id="postit-18" aria-labelledby="postit-18-texto"><label for="postit-18" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-18-texto" style="position-anchor:--postit-18"><span>Plantear ejercicios que requieran la interacción con el medio (ej. interfaz de usuario)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:41.46%;--y:11.52%;--w:3.88%;--h:9.87%;--color:#fdd26e;--lado:9.3rem;anchor-name:--postit-19"><input type="radio" name="postit" id="postit-19" aria-labelledby="postit-19-texto"><label for="postit-19" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-19-texto" style="position-anchor:--postit-19"><span>¿Cómo fomentar (y facilitar) el trabajo en equipo?</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:29.04%;--y:36.89%;--w:3.68%;--h:9.27%;--color:#f4f07c;--lado:9.4rem;anchor-name:--postit-20"><input type="radio" name="postit" id="postit-20" aria-labelledby="postit-20-texto"><label for="postit-20" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-20-texto" style="position-anchor:--postit-20"><span>Definir grupos con un ayudante durante el primer mes</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:32.95%;--y:23.97%;--w:4.08%;--h:8.61%;--color:#f4f07c;--lado:10.0rem;anchor-name:--postit-21"><input type="radio" name="postit" id="postit-21" aria-labelledby="postit-21-texto"><label for="postit-21" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-21-texto" style="position-anchor:--postit-21"><span>Algunos trabajos prácticos / actividades de a una sola compu</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:37.68%;--y:22.65%;--w:3.35%;--h:10.73%;--color:#f4f07c;--lado:9.6rem;anchor-name:--postit-22"><input type="radio" name="postit" id="postit-22" aria-labelledby="postit-22-texto"><label for="postit-22" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-22-texto" style="position-anchor:--postit-22"><span>TP en equipo antes que parcial (progresivo)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:41.03%;--y:22.65%;--w:4.11%;--h:8.94%;--color:#f4f07c;--lado:9.0rem;anchor-name:--postit-23"><input type="radio" name="postit" id="postit-23" aria-labelledby="postit-23-texto"><label for="postit-23" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-23-texto" style="position-anchor:--postit-23"><span>TP Final iterativo/incremental</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:45.62%;--y:22.58%;--w:4.18%;--h:7.55%;--color:#fba444;--lado:10.4rem;anchor-name:--postit-24"><input type="radio" name="postit" id="postit-24" aria-labelledby="postit-24-texto"><label for="postit-24" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-24-texto" style="position-anchor:--postit-24"><span>Proponer actividades obligatorias para resolver en clase (grupales)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:37.71%;--y:34.70%;--w:3.83%;--h:10.26%;--color:#f4f07c;--lado:9.0rem;anchor-name:--postit-25"><input type="radio" name="postit" id="postit-25" aria-labelledby="postit-25-texto"><label for="postit-25" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-25-texto" style="position-anchor:--postit-25"><span>Clase de trabajo en equipo</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:41.84%;--y:34.04%;--w:3.93%;--h:9.74%;--color:#f4f07c;--lado:10.4rem;anchor-name:--postit-26"><input type="radio" name="postit" id="postit-26" aria-labelledby="postit-26-texto"><label for="postit-26" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-26-texto" style="position-anchor:--postit-26"><span>Presentación interactiva de profes y alumnos → romper el hielo <span class="quien">(personas interesadas: Abril)</span></span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:46.02%;--y:33.44%;--w:3.90%;--h:9.01%;--color:#cde873;--lado:12.8rem;anchor-name:--postit-27"><input type="radio" name="postit" id="postit-27" aria-labelledby="postit-27-texto"><label for="postit-27" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-27-texto" style="position-anchor:--postit-27"><span>¿Qué actividades podríamos hacer para que se conozcan? → Ejercicios de a 2, rotativos (simples, uno por clase)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:33.45%;--y:45.10%;--w:3.78%;--h:7.35%;--color:#f4f07c;--lado:9.0rem;anchor-name:--postit-28"><input type="radio" name="postit" id="postit-28" aria-labelledby="postit-28-texto"><label for="postit-28" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-28-texto" style="position-anchor:--postit-28"><span>Pair Programming temprana</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:37.96%;--y:45.23%;--w:4.28%;--h:8.87%;--color:#cde873;--lado:10.5rem;anchor-name:--postit-29"><input type="radio" name="postit" id="postit-29" aria-labelledby="postit-29-texto"><label for="postit-29" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-29-texto" style="position-anchor:--postit-29"><span>Dar algo de teoría/material/práctica <strong>explícita</strong> sobre <em>pair programming</em></span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:46.20%;--y:48.48%;--w:3.78%;--h:9.80%;--color:#f4f07c;--lado:10.4rem;anchor-name:--postit-30"><input type="radio" name="postit" id="postit-30" aria-labelledby="postit-30-texto"><label for="postit-30" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-30-texto" style="position-anchor:--postit-30"><span>Dar pequeñas explicaciones como ayudantes para mejorar la confianza</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:37.03%;--y:56.16%;--w:3.95%;--h:10.26%;--color:#f4f07c;--lado:9.0rem;anchor-name:--postit-31"><input type="radio" name="postit" id="postit-31" aria-labelledby="postit-31-texto"><label for="postit-31" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-31-texto" style="position-anchor:--postit-31"><span>Merienda (o algo) al final de la materia</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:33.63%;--y:70.60%;--w:3.70%;--h:9.74%;--color:#cde873;--lado:10.7rem;anchor-name:--postit-32"><input type="radio" name="postit" id="postit-32" aria-labelledby="postit-32-texto"><label for="postit-32" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-32-texto" style="position-anchor:--postit-32"><span>Mejorar la integración de Cuis con git (ej. usando Tonel) <span class="quien">(personas interesadas: Fercho, Mati F)</span></span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:31.66%;--y:56.42%;--w:5.01%;--h:8.21%;--color:#ffffff;--lado:12.0rem;anchor-name:--postit-33"><input type="radio" name="postit" id="postit-33" aria-labelledby="postit-33-texto"><label for="postit-33" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-33-texto" style="position-anchor:--postit-33"><span>La integración con git se podría usar para mejorar la experiencia de actualización de la imagen</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:37.53%;--y:70.66%;--w:3.75%;--h:9.60%;--color:#cde873;--lado:11.0rem;anchor-name:--postit-34"><input type="radio" name="postit" id="postit-34" aria-labelledby="postit-34-texto"><label for="postit-34" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-34-texto" style="position-anchor:--postit-34"><span>Implementar una herramienta para trabajo colaborativo en tiempo real en Cuis</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:41.31%;--y:71.52%;--w:3.98%;--h:9.27%;--color:#fba444;--lado:10.3rem;anchor-name:--postit-35"><input type="radio" name="postit" id="postit-35" aria-labelledby="postit-35-texto"><label for="postit-35" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-35-texto" style="position-anchor:--postit-35"><span>Implementar una herramienta de pair programming en CUIS <span class="quien">(personas interesadas: Santi, Enzo)</span></span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:54.08%;--y:17.88%;--w:3.85%;--h:9.40%;--color:#cde873;--lado:11.4rem;anchor-name:--postit-36"><input type="radio" name="postit" id="postit-36" aria-labelledby="postit-36-texto"><label for="postit-36" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-36-texto" style="position-anchor:--postit-36"><span>Plantearles un ejercicio exclusivamente de análisis de código y refactorización</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:60.05%;--y:18.08%;--w:4.36%;--h:10.20%;--color:#cde873;--lado:10.4rem;anchor-name:--postit-37"><input type="radio" name="postit" id="postit-37" aria-labelledby="postit-37-texto"><label for="postit-37" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-37-texto" style="position-anchor:--postit-37"><span>Herramienta para visualizar diagramas de clases (y objetos) en Cuis</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:60.25%;--y:28.28%;--w:3.93%;--h:7.68%;--color:#fba444;--lado:10.2rem;anchor-name:--postit-38"><input type="radio" name="postit" id="postit-38" aria-labelledby="postit-38-texto"><label for="postit-38" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-38-texto" style="position-anchor:--postit-38"><span>Ampliar las actividades actuales para incluir diagramas de clase</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:53.50%;--y:45.56%;--w:4.06%;--h:9.07%;--color:#cde873;--lado:11.6rem;anchor-name:--postit-39"><input type="radio" name="postit" id="postit-39" aria-labelledby="postit-39-texto"><label for="postit-39" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-39-texto" style="position-anchor:--postit-39"><span>Ejercicio para identificar el qué vs. el cómo (quizás también en situaciones cotidianas)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:70.93%;--y:20.00%;--w:3.85%;--h:8.61%;--color:#cde873;--lado:9.0rem;anchor-name:--postit-40"><input type="radio" name="postit" id="postit-40" aria-labelledby="postit-40-texto"><label for="postit-40" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-40-texto" style="position-anchor:--postit-40"><span>Linter piola para Cuis</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:78.56%;--y:19.27%;--w:4.23%;--h:9.40%;--color:#cde873;--lado:11.8rem;anchor-name:--postit-41"><input type="radio" name="postit" id="postit-41" aria-labelledby="postit-41-texto"><label for="postit-41" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-41-texto" style="position-anchor:--postit-41"><span>Reemplazar la implementación de objetos denotativos por otra más simple (y mostrable en O3)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="der" style="--x:92.62%;--y:9.54%;--w:4.03%;--h:8.28%;--color:#cde873;--lado:9.0rem;anchor-name:--postit-42"><input type="radio" name="postit" id="postit-42" aria-labelledby="postit-42-texto"><label for="postit-42" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-42-texto" style="position-anchor:--postit-42"><span>Implementar un “modo VIM” para Cuis</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:79.85%;--y:29.47%;--w:3.95%;--h:9.40%;--color:#fdd26e;--lado:10.5rem;anchor-name:--postit-43"><input type="radio" name="postit" id="postit-43" aria-labelledby="postit-43-texto"><label for="postit-43" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-43-texto" style="position-anchor:--postit-43"><span>¿Qué mejoras le servirían a Smalltalk (como lenguaje y como sistema)?</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:79.85%;--y:38.87%;--w:3.95%;--h:6.23%;--color:#cde873;--lado:12.0rem;anchor-name:--postit-44"><input type="radio" name="postit" id="postit-44" aria-labelledby="postit-44-texto"><label for="postit-44" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-44-texto" style="position-anchor:--postit-44"><span>Implementar <em>namespaces</em> (módulos?) en Cuis [desafiante tanto técnica como conceptualmente]</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="der" style="--x:88.06%;--y:35.10%;--w:3.83%;--h:9.14%;--color:#fdd26e;--lado:10.0rem;anchor-name:--postit-45"><input type="radio" name="postit" id="postit-45" aria-labelledby="postit-45-texto"><label for="postit-45" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-45-texto" style="position-anchor:--postit-45"><span>¿Podemos tener <strong>el mejor</strong> ambiente para programar con objetos?</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:71.21%;--y:35.70%;--w:3.88%;--h:9.21%;--color:#fdd26e;--lado:12.6rem;anchor-name:--postit-46"><input type="radio" name="postit" id="postit-46" aria-labelledby="postit-46-texto"><label for="postit-46" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-46-texto" style="position-anchor:--postit-46"><span>Herramientas (alternativas a los LLMs) para automatizar lo accesorio [reducir complicaciones accidentales]</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li style="--x:71.21%;--y:44.90%;--w:3.88%;--h:9.40%;--color:#cde873;--lado:12.8rem;anchor-name:--postit-47"><input type="radio" name="postit" id="postit-47" aria-labelledby="postit-47-texto"><label for="postit-47" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-47-texto" style="position-anchor:--postit-47"><span>Analizar qué refactorings automatizados (o code smells) nos faltan en Cuis [herramientas alternativas a la IA]</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:63.02%;--y:55.10%;--w:3.83%;--h:10.13%;--color:#fdd26e;--lado:11.7rem;anchor-name:--postit-48"><input type="radio" name="postit" id="postit-48" aria-labelledby="postit-48-texto"><label for="postit-48" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-48-texto" style="position-anchor:--postit-48"><span>¿Cómo reducir “fricciones” al momento de programar? [reducir complicaciones accidentales]</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:62.39%;--y:65.50%;--w:4.16%;--h:9.01%;--color:#f4f07c;--lado:9.0rem;anchor-name:--postit-49"><input type="radio" name="postit" id="postit-49" aria-labelledby="postit-49-texto"><label for="postit-49" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-49-texto" style="position-anchor:--postit-49"><span>Disminuir la fricción en el Cuis</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:66.95%;--y:65.96%;--w:3.85%;--h:9.67%;--color:#cde873;--lado:10.2rem;anchor-name:--postit-50"><input type="radio" name="postit" id="postit-50" aria-labelledby="postit-50-texto"><label for="postit-50" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-50-texto" style="position-anchor:--postit-50"><span>Preconfigurar Cuis para que sea amigable</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:70.98%;--y:65.89%;--w:3.98%;--h:9.14%;--color:#cde873;--lado:11.7rem;anchor-name:--postit-51"><input type="radio" name="postit" id="postit-51" aria-labelledby="postit-51-texto"><label for="postit-51" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-51-texto" style="position-anchor:--postit-51"><span>Hacer una revisión de la UX/DX de Cuis (ej. con respecto a los refactorings automatizados)</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:75.39%;--y:66.03%;--w:3.90%;--h:9.40%;--color:#cde873;--lado:9.5rem;anchor-name:--postit-52"><input type="radio" name="postit" id="postit-52" aria-labelledby="postit-52-texto"><label for="postit-52" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-52-texto" style="position-anchor:--postit-52"><span>Traducir la interfaz de usuario de Cuis al castellano</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:58.54%;--y:76.75%;--w:3.83%;--h:9.67%;--color:#cde873;--lado:13.8rem;anchor-name:--postit-53"><input type="radio" name="postit" id="postit-53" aria-labelledby="postit-53-texto"><label for="postit-53" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-53-texto" style="position-anchor:--postit-53"><span>Pensar en formas de “aumentar computacionalmente” los apuntes de la materia</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:62.44%;--y:76.95%;--w:3.80%;--h:9.74%;--color:#fba444;--lado:9.0rem;anchor-name:--postit-54"><input type="radio" name="postit" id="postit-54" aria-labelledby="postit-54-texto"><label for="postit-54" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-54-texto" style="position-anchor:--postit-54"><span>Actividades integradas en Cuis</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:66.25%;--y:76.95%;--w:4.13%;--h:9.74%;--color:#f4f07c;--lado:9.1rem;anchor-name:--postit-55"><input type="radio" name="postit" id="postit-55" aria-labelledby="postit-55-texto"><label for="postit-55" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-55-texto" style="position-anchor:--postit-55"><span>Mejora de Cuis: tour / tutorial interactivo <span class="quien">(personas interesadas: Elian)</span></span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba" style="--x:70.81%;--y:77.68%;--w:4.23%;--h:7.95%;--color:#cde873;--lado:9.6rem;anchor-name:--postit-56"><input type="radio" name="postit" id="postit-56" aria-labelledby="postit-56-texto"><label for="postit-56" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-56-texto" style="position-anchor:--postit-56"><span>UI incremental, acompañando el avance de la cursada</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+            <li class="arriba der" style="--x:87.96%;--y:70.79%;--w:3.85%;--h:8.81%;--color:#cde873;--lado:11.4rem;anchor-name:--postit-57"><input type="radio" name="postit" id="postit-57" aria-labelledby="postit-57-texto"><label for="postit-57" class="zona" aria-hidden="true"></label><label for="postit-ninguno" class="zona zona-cerrar" aria-hidden="true"></label><p class="tarjeta" id="postit-57-texto" style="position-anchor:--postit-57"><span>Encuesta de fin de curso, tanto para estudiantes aprobados como los que abandonaron</span><label for="postit-ninguno" class="cerrar" aria-hidden="true" title="Cerrar">×</label></p></li>
+          </ul>
+        </div>
+      </div>
+      <figcaption>Los post-its del final del segundo brainstorming. Seleccioná un post-it para leerlo, y con las flechas del teclado podés navegar entre ellos.</figcaption>
+    </figure>
+
+    <p>Algunos temas aparecieron con más fuerza, como el seguimiento de los estudiantes durante la cursada para detectar a tiempo qué temas están flojos (o quiénes se están trabando), y poder darnos el tiempo para afianzarlos antes de seguir avanzando. Otro tema fue el trabajo en equipo, que en la primera sesión apareció como parte del propósito de la materia, y que acá se tradujo en propuestas concretas para fomentarlo desde el principio de la cursada (por ejemplo, con <em>pair programming</em> temprano, o con actividades grupales en clase). También volvió la pregunta sobre cómo gestionar el uso de los LLMs, y en general las ideas sobre eso se plantearon como experimentos.</p>
+    <p>Una buena parte del pizarrón, además, tiene que ver con Cuis. Muchas de esas ideas vienen de lo que charlamos sobre el enfoque: si valoramos la simplicidad, vale la pena reducir las “fricciones” al programar y construir herramientas que automaticen lo accesorio (como los <em>refactorings</em>), en vez de delegar ese trabajo en los LLMs.</p>
+  </section>
+
+  <section id="cierre" aria-labelledby="cierre-titulo">
+    <h2 id="cierre-titulo">Cierre</h2>
+
+    <p>Creo que el encuentro terminó muy bien. Nos fuimos pensando en muchas cosas, y también sintiéndonos bien por habernos reunido.</p>
+    <p>Nos llevamos varias ideas para mejorar la materia. Ahora queda ver cómo seguimos, para empezar a ponerlas en práctica el cuatrimestre que viene.</p>
+
+    <figure class="foto foto-grupal">
+      <img src="fotos/grupo.webp" width="1048" height="772" alt="Foto grupal de las nueve personas que participamos del encuentro, al aire libre, frente al edificio del rectorado de la Universidad Nacional de Quilmes.">
+    </figure>
+  </section>
+
+  <hr />
+
+  <section id="referencias" aria-labelledby="referencias-titulo">
+    <h2 id="referencias-titulo">Referencias</h2>
+
+    <ul class="referencias">
+      <li>Kent Beck. <cite lang="en">Mastering Programming</cite>. Nota de Facebook, 2016. <a href="https://gist.github.com/furey/52722325dfe3473ab0f8b653c157d374">Copia en GitHub Gist</a>.</li>
+      <li>
+        <p>Marshall McLuhan y Quentin Fiore. <cite>El medio es el masaje: un inventario de efectos</cite> (<cite lang="en">The Medium is the Massage: An Inventory of Effects</cite>, 1967).</p>
+        <p class="comentario">Publicado en 1967, en pleno auge de la televisión, habla sobre cómo los medios electrónicos moldean nuestra forma de pensar y de vivir. Este es el libro que les mostré, y del que saqué un par de citas que leímos (que no figuran en este documento).</p>
+      </li>
+      <li id="ref-mit">
+        <p>Massachusetts Institute of Technology. <cite lang="en"><a href="https://bpb-us-e1.wpmucdn.com/sites.mit.edu/dist/d/2418/files/2026/09/AI-Committee-Final-Report-Aug-13.pdf">Report of MIT's Ad Hoc Committee on AI Use in Teaching, Learning, and Research Training</a></cite>. <time datetime="2026-08-13">13 de agosto de 2026</time>.</p>
+        <p class="comentario">Este reporte del MIT habla sobre cómo están empezando a manejar allá el uso (e impacto) de los LLMs / la inteligencia artificial generativa. Leyéndolo me inspiré sobre algunas cosas que mencioné durante el encuentro, en particular en la sección “<a href="#actitud">Con qué actitud encaramos esto</a>”.</p>
+      </li>
+      <li>Programa de Programación con Objetos&nbsp;1 (2021). Disponible en <a href="https://cpi.blog.unq.edu.ar/materias/obj1/">cpi.blog.unq.edu.ar/materias/obj1</a>.</li>
+    </ul>
+  </section>
+
+</main>
+
+</body>
+</html>
